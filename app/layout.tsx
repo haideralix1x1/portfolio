@@ -11,6 +11,7 @@ export const metadata: Metadata = {
     "Ali Haider is a Simulation Software Engineer building real-time 3D systems, digital twins, mobile games, and immersive experiences.",
   icons: {
     icon: "/favicon.png",
+    apple: "/apple-icon.png",
   },
     generator: 'v0.app'
 }

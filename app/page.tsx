@@ -31,7 +31,7 @@ const skills = ["Unity", "C# / .NET", "Digital Twins", "VR / ML Agents", "React 
 
 
 
-const playStoreProjects = [{ title: "Box Buddy", type: "Published mobile game", copy: "A mobile 2.5D game developed, optimized, and published on Google Play.", image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Gemini_Generated_Image_sftc1esftc1esftc-4FAjvlMnWmLuxEdSYZYSCIa0b925Ag.jpg", publisherMark: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Highres-LBVjga5I0tFY99Deasau2HF1iksKv0.png", href: "https://play.google.com/store/apps/details?id=com.GameDisaster.BoxBuddy&hl=en&pli=1", developerHref: "https://play.google.com/store/apps/dev?id=5080920650709831944&hl=en" }]
+const playStoreProjects = [{ title: "Box Buddy", type: "Published mobile game", copy: "A mobile 2.5D game developed, optimized, and published on Google Play.", image: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Gemini_Generated_Image_sftc1esftc1esftc-4FAjvlMnWmLuxEdSYZYSCIa0b925Ag.jpg", publisherMark: "/nameless-forge-mark.png", href: "https://play.google.com/store/apps/details?id=com.GameDisaster.BoxBuddy&hl=en&pli=1", developerHref: "https://play.google.com/store/apps/dev?id=5080920650709831944&hl=en" }]
 
 export default function PortfolioPage() {
   const [menuOpen, setMenuOpen] = useState(false)
